@@ -1,1 +1,1 @@
-# thomas-x-69.github.io
+this is the main repo for grinddragon.me
